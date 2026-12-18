@@ -2375,6 +2375,11 @@
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
                         </g>
                     </g>
                 </svg>
@@ -2462,7 +2467,7 @@
                                         </div>
                                     </div>
                                     <div class="achievement">
-                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABgQFA//EACwQAAEDAwQABQIHAAAAAAAAAAECAwQFBhEABxIhExQiMUFRgRUWFyMyUnH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQIE/8QAHhEAAgMBAAIDAAAAAAAAAAAAAQIAAxEEEiExQbH/2gAMAwEAAhEDEQA/ABG1Fg2zeVhqemxZDNQakKZclNPEKOMKGAcpxxUB7aQUXaGxnai6GKlJqS4quL8bzaCEnsYXwAUOwfke2sm2W+OztrRGFKYaqtSUzN8I8VPo5O5SVDvsISCR8DGkjdq0rzyI1Jjx6VNjPOIp9VYd4uBSE5Uh1vJ5kYwoq6IJPyM29q14CJjTntu82V89nJzuXayxoiILzxZpEdMgF1TspQD6eJ/bBWrrJwcjvAOsTd2w7Rtyxpc6nQBGnFbbcdfmFqyoqGRgqIPpCtIPy4mWtVSuCPHrFWkIBU6tl15ppJAUGmm0ghAAIwpXqzk4wc6CXfSlR7LuimOOOtxKO7Dlxo/IlLa3FLbWAVZPE5zjPv8AfSW5XJUCB5bagru5+Rona2olxfpNRp0Vnz0eJUPHjRozfJxKB4qVKI91etXsPYd/5RT9wJlFrCHK1Akw5SuTgRLaUkerorCT0CcEFQx86j2h3Mpts20KXWHHPS84tshBIQghOB0PklZ00nbuWZUIy485IksLxybejqWlWDkZBT9dU1aWDSZK9F1DlQmjfqFqnuB+Jzm2KVCenSCjg0y0gu8QE4ISnsD0jvGM/Op6q3VXtub1qNVpj9PS8mEy2l5vwyrg73hJ7wApPftpVB3YsqlIQzSYqIzC3CpxMeMWwPT/ACICR9ANYO6W6NDuCy5tKpinXJElTY7QQEhKwrPYH9cffQtSINBjfpuuYL4EDR+z/9k=" alt="" />
+                                        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mOcOnfpfwAGfgLYttYINwAAAABJRU5ErkJggg==" alt="" />
                                         <div>
                                             <div class="name">
                                                 <div>Item Descriptions</div>
